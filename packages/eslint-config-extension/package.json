@@ -29,7 +29,7 @@
   "dependencies": {
     "@freaktechnik/eslint-config-browser": "^14.1.0",
     "eslint-plugin-no-unsanitized": "^4.1.5",
-    "globals": "^17.15.0"
+    "globals": "^17.15.1"
   },
   "devDependencies": {
     "eslint": "^10.17.0"
